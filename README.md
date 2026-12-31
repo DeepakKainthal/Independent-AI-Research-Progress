@@ -239,6 +239,8 @@ Further evidence on autonomous development, mathematical capability discovery, p
 
 [Read Part III (PDF)](research-paper-part-iii-dec-2026.pdf)
 
+**LinkedIn Research Announcement:** [Part III — From Capability Preservation to Verified Learning](https://lnkd.in/p/gncSEE6q)
+
 ---
 
 All three publications form part of my ongoing independent AI research into continuously developing artificial intelligence.
