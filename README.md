@@ -1,8 +1,10 @@
 # Independent AI Research — Progress and Results
 
-**Deepak Kainthal | Research in progress | November 2026**
+**Deepak Kainthal | Independent Researcher | November–December 2026**
 
 I am exploring whether AI systems can keep learning and improving while retaining earlier knowledge, handling multi-step tasks more reliably, and using computing resources more carefully.
+
+My research has progressively extended from controlled learning and reasoning experiments toward executable intelligence, autonomous capability discovery, persistent learning, and neural capability acquisition.
 
 This repository is a public record of selected research updates. It is **not a software release** or a claim that a complete general-purpose AI system has been built.
 
@@ -12,8 +14,11 @@ This repository is a public record of selected research updates. It is **not a s
 - Learning new information without damaging earlier knowledge.
 - Memory accuracy and maintenance during repeated operation.
 - Reducing unnecessary computation without sacrificing correct results.
+- Autonomous discovery, verification, and retention of new capabilities.
+- Acquisition and consolidation of useful knowledge from multiple pretrained AI models.
+- Continuous development of independently executable intelligence.
 
-## Selected results
+## Selected results — Part I
 
 These numbers come from saved results of controlled experiments, mostly with synthetic tasks. The tests were **not independently rerun** for this public release.
 
@@ -85,22 +90,100 @@ The results remain limited to their respective experimental conditions. General-
 
 **Full research continuation:** [Read Part II — From Controlled Experiments to Executable Intelligence (PDF)](research-paper-part-ii-nov-2026.pdf)
 
+## Research progress — Part III (31 December 2026)
+
+### From capability preservation to verified learning
+
+In the third stage of my research, I investigated a deeper question: whether an AI system can move beyond reproducing existing capabilities and begin acquiring, verifying, retaining, correcting, and developing genuinely new capabilities.
+
+My December research extended into autonomous mathematical capability discovery, persistent learning across execution sessions, selective consolidation of experience, acquisition of useful information from multiple pretrained models, and the development of independently trained neural weights.
+
+A central objective was to distinguish genuine learning from apparent learning, memorisation, and the reproduction of capabilities that were already present.
+
+### Selected results — Part III
+
+| Study | Recorded result | Test scope |
+|---|---|---|
+| Capability preservation | **102/102** complete execution cases | Bounded model-execution qualification |
+| Numerical reference agreement | **510/510** direct-reference digest checks matched | Selected numerical comparisons against the direct reference |
+| Historical output preservation | **96/96** greedy output tokens matched | Selected historical output comparisons |
+| Historical numerical exactness | **0/18** exact numerical prefill comparisons matched | Separate historical reference; original exactness requirement remained unmet |
+| Prediction stability | **4,510/4,510** highest-scoring choices matched | Local numerical comparison |
+| Autonomous mathematical discovery | **112 held-out checks** | Bounded discovery of a mathematical capability |
+| Native-only neural learning | **51.09%** | Mean complete semantic-frame accuracy across three seeds |
+| Randomized-signal control | **50.00%** | Matched three-seed control condition |
+| Genuine semantic transfer | **56.45%** | Mean complete semantic-frame accuracy across three paired seeds |
+| Transfer consistency | **3/3** paired seeds favored genuine transfer | Comparison against native-only and randomized-signal conditions |
+
+### Autonomous development and persistent learning
+
+I investigated whether newly acquired capabilities could remain available beyond the execution session in which they were learned.
+
+The experiments demonstrated bounded progress in:
+
+- Automatic discovery and verification of mathematical capabilities.
+- Persistent reuse of learned capabilities across fresh execution processes.
+- Controlled correction of previously learned behavior.
+- Selective consolidation of accumulated experience.
+- Development of additional capabilities from prior learning.
+- Acquisition and retention of useful information from multiple pretrained models.
+
+These investigations distinguish temporary successful behavior from persistent, verified capability acquisition.
+
+### Neural capability acquisition
+
+An important part of this research was determining whether useful information from pretrained AI models could contribute to the development of independently trained neural capabilities.
+
+Earlier negative-control experiments did not establish a benefit from genuine pretrained-model signals. I retained those failures and continued investigating the conditions under which meaningful transfer could occur.
+
+In the latest controlled three-seed comparison, genuine semantic transfer improved mean complete semantic-frame accuracy by:
+
+- **5.36 percentage points** compared with native-only learning.
+- **6.45 percentage points** compared with randomized signals.
+
+All three paired seeds favored genuine transfer.
+
+These findings provide bounded experimental evidence that targeted information transfer can improve learned semantic behavior under the tested conditions. They do not establish universal transferability or unrestricted language understanding.
+
+### Scientific observations and remaining questions
+
+- Preserving an existing capability is not equivalent to acquiring a genuinely new capability.
+- Agreement in discrete predictions does not establish exact numerical equivalence.
+- Successful learning must be distinguished from memorisation and previously existing knowledge.
+- Persistent learning requires verification of retained capabilities, not merely successful execution during training.
+- Negative controls are essential for determining whether improvements arise from meaningful information transfer.
+- Neural semantic learning and reliable independent execution remain distinct challenges.
+
+Native solvable execution remained below its **70% qualification target**. General language competence, unrestricted autonomous learning, and complete integration of neural learning with the established retention, verification, and correction lifecycle remain open research challenges.
+
+The findings represent progress under specific experimental conditions rather than a single measure of overall intelligence.
+
+**Full research continuation:** [Read Part III — From Capability Preservation to Verified Learning (PDF)](research-paper-part-iii-dec-2026.pdf)
+
 ## Short research overview
 
 [Read the two-page overview (PDF)](research-introduction-nov-2026.pdf).
 
-For precise context, see [RESULTS.md](RESULTS.md). For the public research timeline, see [UPDATES.md](UPDATES.md).
+For earlier experimental context, see [RESULTS.md](RESULTS.md). For the public research timeline, see [UPDATES.md](UPDATES.md).
 
 ## What the results do not establish
 
 - They do **not** prove that a finished general-purpose AI model exists.
+- They do **not** establish artificial general intelligence or unrestricted autonomous development.
 - They do **not** establish performance on public, real-world AI benchmarks.
+- Bounded capability preservation does **not** establish equivalence across all possible inputs.
 - The work estimates in some experiments do **not** measure electrical energy or GPU efficiency on physical hardware.
-- Independent replication is not yet available from this public record, and some experiments found meaningful failures or trade-offs.
+- Independent replication is not yet available from this public record.
+- Production readiness has not been established.
+- Some experiments identified meaningful failures, limitations, and unresolved research questions.
 
 ## What I plan to share
 
-I will post progress when there is a meaningful result, a new limitation, or a question worth discussing. I am interested in scientific feedback on **the research questions and evaluation methods**, including ways to test reliability more rigorously.
+I will continue publishing progress when there is a meaningful result, a new limitation, or a question worth discussing.
+
+My ongoing research focuses on the development of AI systems that can acquire new capabilities, retain earlier learning, correct mistakes, and progressively improve their intelligence while maintaining reliability and computational efficiency.
+
+I am interested in scientific feedback on **the research questions and evaluation methods**, including ways to test learning, generalisation, retention, and reliability more rigorously.
 
 Detailed implementation and unpublished methods are not part of this public repository.
 
@@ -109,17 +192,32 @@ Detailed implementation and unpublished methods are not part of this public repo
 ## Research Publications
 
 ### Part I — Research Introduction
+
+Published: November 2026
+
 Initial experimental findings in continuous learning, reasoning reliability, knowledge preservation, and computational efficiency.
 
 [Read Part I (PDF)](research-introduction-nov-2026.pdf)
 
 ### Part II — From Controlled Experiments to Executable Intelligence
+
 Published: 27 November 2026
 
 Further experimental findings in autonomous learning, mathematical verification, reasoning, language understanding, and system reliability, along with progress toward executable intelligence.
 
 [Read Part II (PDF)](research-paper-part-ii-nov-2026.pdf)
 
-Both documents are part of my ongoing independent AI research.
+### Part III — From Capability Preservation to Verified Learning
+
+Published: 31 December 2026
+
+Further evidence on autonomous development, mathematical capability discovery, persistent learning, experience consolidation, multi-model capability acquisition, and controlled neural semantic transfer.
+
+[Read Part III (PDF)](research-paper-part-iii-dec-2026.pdf)
+
+---
+
+All three publications form part of my ongoing independent AI research into continuously developing artificial intelligence.
 
 — Deepak Kainthal
+
