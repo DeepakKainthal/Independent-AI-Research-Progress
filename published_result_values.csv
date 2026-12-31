@@ -10,7 +10,7 @@ Modeled memory maintenance,Minimum work reduction across five runs,62.651,percen
 Part II - Finite-domain learning,Successfully learned,72,count,72 supported tasks
 Part II - Learning verification,Incorrect candidates rejected,48,count,48 incorrect candidates
 Part II - Conditional statistical evaluation,Intervals covering known probability,1200,count,1200 simulated intervals under stated assumptions
-Part II - Real-model statistical evaluation,Intervals covering reference probability,36,count,40 evaluated intervals
+Part II - Real-model decision evaluation,Correct decisions,36,count,40 recorded finite-domain decisions regraded against a separate mathematical reference
 Part II - Native generation reproduction,Fresh recorded output matches,16,count,16 evaluated checks
 Part II - Native generation reproduction,Held-out recorded output matches,12,count,12 evaluated checks
 Part II - Bounded execution,Successful checks,164,count,164 bounded execution checks
@@ -92,3 +92,6 @@ Part III - Integrated software qualification,Successful integrated workload turn
 Part III - Integrated software qualification,Successful lifecycle operations,6,count,6 lifecycle operations
 Part III - Integrated software qualification,Passing native-worker tests,25,count,25 native-worker tests
 Part III - Concurrent workload,Reference matches,624,count,624 earlier concurrent workload checks
+Part III - Experience consolidation,Original serialized payload,7510,bytes,Controlled payload-size comparison
+Part III - Experience consolidation,Consolidated serialized payload,2392,bytes,Controlled payload-size comparison
+Part III - Experience consolidation,Serialized payload reduction,68.15,percent,Controlled payload-size comparison
