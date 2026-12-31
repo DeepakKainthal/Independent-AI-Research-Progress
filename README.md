@@ -115,6 +115,30 @@ A central objective was to distinguish genuine learning from apparent learning, 
 | Genuine semantic transfer | **56.45%** | Mean complete semantic-frame accuracy across three paired seeds |
 | Transfer consistency | **3/3** paired seeds favored genuine transfer | Comparison against native-only and randomized-signal conditions |
 
+### Figures — Part III
+
+**Autonomous capability discovery** — bounded mathematical capability discovery and evaluation on held-out checks.
+
+![Autonomous mathematical capability discovery](part_iii_capability_discovery.png)
+
+**Experience consolidation** — reduction in stored experience payload under controlled consolidation conditions.
+
+![Experience consolidation results](part_iii_experience_consolidation.png)
+
+**Neural learning and negative controls** — earlier experiments in which genuine pretrained-model signals did not establish a learning advantage.
+
+![Neural learning negative-control experiment](part_iii_negative_control.png)
+
+**Controlled semantic transfer** — comparison of native-only learning, randomized signals, and genuine semantic transfer across three paired seeds.
+
+![Controlled neural semantic transfer](part_iii_semantic_transfer.png)
+
+**Native execution qualification** — measured execution performance against the defined qualification target, highlighting the remaining generalisation and execution challenges.
+
+![Native execution qualification](part_iii_execution_qualification.png)
+
+These figures are taken from my Part III research paper. They represent distinct experimental evaluations, including successful findings, negative results, and unmet qualification targets. They are not additional experimental runs and should not be interpreted as a combined measure of intelligence.
+
 ### Autonomous development and persistent learning
 
 I investigated whether newly acquired capabilities could remain available beyond the execution session in which they were learned.
