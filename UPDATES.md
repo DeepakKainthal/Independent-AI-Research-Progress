@@ -86,6 +86,8 @@ The third paper includes experimental findings, five research figures, negative 
 - [Selected experimental findings](RESULTS.md)
 - [Research overview and figures](README.md)
 
+**Public research announcement:** [LinkedIn — Research Paper Part III](https://lnkd.in/p/gncSEE6q)
+
 ---
 
 ## Continuing research direction
