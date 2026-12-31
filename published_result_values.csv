@@ -7,3 +7,88 @@ Knowledge accuracy,Learning with checks,99.003,percent,"120,000 generated learni
 Harmful updates,Learning without the same checks,2163,count,"120,000 generated learning events"
 Harmful updates,Learning with checks,59,count,"120,000 generated learning events"
 Modeled memory maintenance,Minimum work reduction across five runs,62.651,percent,Five separate million-event simulated runs
+Part II - Finite-domain learning,Successfully learned,72,count,72 supported tasks
+Part II - Learning verification,Incorrect candidates rejected,48,count,48 incorrect candidates
+Part II - Conditional statistical evaluation,Intervals covering known probability,1200,count,1200 simulated intervals under stated assumptions
+Part II - Real-model statistical evaluation,Intervals covering reference probability,36,count,40 evaluated intervals
+Part II - Native generation reproduction,Fresh recorded output matches,16,count,16 evaluated checks
+Part II - Native generation reproduction,Held-out recorded output matches,12,count,12 evaluated checks
+Part II - Bounded execution,Successful checks,164,count,164 bounded execution checks
+Part II - Structural reliability,Reference comparison matches,12288,count,12288 structural comparison checks
+Part II - Software qualification,Passing library unit tests,922,count,Workspace library test suite
+Part III - Capability preservation,Complete model-execution cases,102,count,102 evaluated cases
+Part III - Numerical reference agreement,Direct-reference digest matches,510,count,510 direct-reference checks
+Part III - Historical output preservation,Greedy output token matches,96,count,96 historical token comparisons
+Part III - Historical numerical exactness,Exact numerical prefill matches,0,count,18 historical prefill comparisons
+Part III - Prediction stability,Highest-scoring choice matches,4510,count,4510 local position-level comparisons
+Part III - Numerical comparison,Compared numerical values,72160,count,Local numerical comparison
+Part III - Numerical comparison,Maximum absolute difference,0.000029564,absolute_difference,72160 local numerical values
+Part III - Mathematical capability discovery,Earlier best candidate matches,77,count,126 finite reference cases
+Part III - Mathematical capability discovery,Earlier best candidate accuracy,61.11,percent,126 finite reference cases
+Part III - Mathematical capability discovery,Discovered candidate matches,126,count,126 finite reference cases
+Part III - Mathematical capability discovery,Discovered candidate accuracy,100.00,percent,126 finite reference cases
+Part III - Mathematical capability discovery,Demonstration cases passed,14,count,14 demonstration cases
+Part III - Mathematical capability discovery,Held-out checks passed,112,count,112 held-out verification checks
+Part III - Mathematical generalisation,Extended domain checks passed,1920,count,1920 extended input-domain checks
+Part III - Mathematical discovery verification,Auxiliary tests passed,8,count,8 auxiliary verification tests
+Part III - Recursive capability development,Parent capability checks passed,2046,count,2046 parent capability checks
+Part III - Recursive capability development,Derived capability checks passed,2046,count,2046 derived capability checks
+Part III - Recursive capability development,Detached execution checks passed,10230,count,10230 checks across five fresh processes
+Part III - Recursive capability development,Declared search-work reduction,3.37,percent,Controlled search-work accounting comparison
+Part III - Autonomous learning,Reference trace steps reproduced,48,count,48-step controlled learning reference trace
+Part III - Autonomous learning,Behavioral rules identified,5,count,Existing bounded hypothesis space
+Part III - Autonomous correction,Previously learned rules revised,1,count,Controlled contradictory evidence
+Part III - Persistent learning,Successful fresh learning processes,6,count,6 fresh learning processes
+Part III - Persistent learning,Before-and-after domain checks passed,402,count,402 domain verification checks
+Part III - Persistent learning,Rollback checks passed,201,count,201 rollback checks
+Part III - Persistent learning,Mature capability verification,1005,count,1005 checks across five fresh processes
+Part III - Persistent learning,Detached capability reuse,1005,count,1005 checks after original learning-store removal
+Part III - Early neural learning,Native output agreement checks,48,count,48 bounded native-output checks
+Part III - Early neural learning,Unseen factual phrasing accuracy,91.7,percent,Selected factual evaluation subset
+Part III - Early neural learning,Overall unseen-task accuracy,30.8,percent,Early unseen-task evaluation
+Part III - Early neural learning,Unseen mathematical accuracy,6.7,percent,Selected mathematical evaluation subset
+Part III - Neural generalisation,Training execution accuracy,95.51,percent,Separate capacity experiment training evaluation
+Part III - Neural generalisation,Unseen solvable execution accuracy,20.19,percent,Separate capacity experiment new unseen solvable set
+Part III - Neural generalisation,Incorrect release,21.09,percent,Separate capacity experiment
+Part III - Earlier neural transfer negative control,Native-only learning,5.67,percent,Earlier matched native execution campaign
+Part III - Earlier neural transfer negative control,Semantic supervision,6.95,percent,Earlier matched native execution campaign
+Part III - Earlier neural transfer negative control,Semantic and genuine internal signals,7.64,percent,Earlier matched native execution campaign
+Part III - Earlier neural transfer negative control,Randomized signal control,8.56,percent,Earlier matched native execution campaign
+Part III - Subsequent neural transfer comparison,Native-only learning,32.44,percent,Separate subsequent learning campaign
+Part III - Subsequent neural transfer comparison,Randomized signals,33.56,percent,Separate subsequent learning campaign
+Part III - Subsequent neural transfer comparison,Corrected genuine-signal learning,33.78,percent,Separate subsequent learning campaign
+Part III - Complete semantic-frame accuracy,Native-only learning,51.09,percent,Final matched three-seed campaign
+Part III - Complete semantic-frame accuracy,Randomized external signals,50.00,percent,Final matched three-seed campaign
+Part III - Complete semantic-frame accuracy,Genuine external signals,56.45,percent,Final matched three-seed campaign
+Part III - Semantic transfer improvement,Genuine versus native-only learning,5.36,percentage_points,Final matched three-seed campaign
+Part III - Semantic transfer improvement,Genuine versus randomized signals,6.45,percentage_points,Final matched three-seed campaign
+Part III - Semantic transfer consistency,Seeds favoring genuine transfer over both controls,3,count,3 paired seeds
+Part III - Semantic span binding,Native-only learning,76.55,percent,Final matched three-seed campaign
+Part III - Semantic span binding,Genuine transfer,82.09,percent,Final matched three-seed campaign
+Part III - Semantic span binding,Improvement,5.54,percentage_points,Final matched three-seed campaign
+Part III - Native semantic graph,Native-only learning,49.11,percent,Final matched three-seed campaign
+Part III - Native semantic graph,Genuine transfer,53.27,percent,Final matched three-seed campaign
+Part III - Native semantic graph,Improvement,4.16,percentage_points,Final matched three-seed campaign
+Part III - Native solvable execution,Native-only learning,37.71,percent,Final matched three-seed campaign
+Part III - Native solvable execution,Genuine transfer,40.40,percent,Final matched three-seed campaign
+Part III - Native solvable execution,Improvement,2.69,percentage_points,Final matched three-seed campaign
+Part III - Counterfactual understanding,Native-only learning,56.57,percent,Final matched three-seed campaign
+Part III - Counterfactual understanding,Genuine transfer,67.68,percent,Final matched three-seed campaign
+Part III - Counterfactual understanding,Improvement,11.11,percentage_points,Final matched three-seed campaign
+Part III - Multi-context understanding,Native-only learning,48.72,percent,Final matched three-seed campaign
+Part III - Multi-context understanding,Genuine transfer,58.97,percent,Final matched three-seed campaign
+Part III - Multi-context understanding,Improvement,10.25,percentage_points,Final matched three-seed campaign
+Part III - Native execution qualification,Mean genuine-transfer execution,40.40,percent,Final matched three-seed campaign
+Part III - Native execution qualification,Best individual seed accuracy,44.44,percent,88 correct out of 198
+Part III - Native execution qualification,Best individual seed correct executions,88,count,198 evaluated cases
+Part III - Native execution qualification,Required qualification target,70.00,percent,Study-specific target not met
+Part III - Confidence-based restrictions,Correct solvable execution coverage,12.80,percent,Specific restricted experimental configuration
+Part III - Confidence-based restrictions,Maximum wrong-release criterion,2.00,percent,Qualification criterion with achievement unestablished
+Part III - Experimental neural persistence,Successful checkpoint reloads,9,count,9 experimental checkpoint reloads
+Part III - Experimental source independence,Models executing without original source runtime,2,count,Bounded fresh-process execution tests
+Part III - Integrated software qualification,Passing regression tests,1393,count,Representative late December regression suite
+Part III - Integrated software qualification,Failed regression tests,0,count,Representative late December regression suite
+Part III - Integrated software qualification,Successful integrated workload turns,18,count,18 integrated workload turns
+Part III - Integrated software qualification,Successful lifecycle operations,6,count,6 lifecycle operations
+Part III - Integrated software qualification,Passing native-worker tests,25,count,25 native-worker tests
+Part III - Concurrent workload,Reference matches,624,count,624 earlier concurrent workload checks
